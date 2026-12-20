@@ -1,0 +1,21 @@
+knihy/zaopava/be89277e/kniha.yaml
+  s_d3f71ddd67b8f9::t_d8cdc38fb08e67 1-9
+knihy/zaopava/be89277e/precteno.tsv
+  s_d3f71ddd67b8f9::t_764f403de407cc 1-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ada6c3682a854862efc1293123e98c6c702a505a",
+  "prompts": {},
+  "sessions": {
+    "s_d3f71ddd67b8f9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7424aa64-3c5e-491a-a5eb-00252fc5c7cd",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Radek Feber <radek.feber@pricefx.com>"
+    }
+  }
+}
